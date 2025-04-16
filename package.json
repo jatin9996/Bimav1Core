@@ -1,0 +1,25 @@
+{
+  "name": "hardhat-project",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-foundry": "^1.1.2",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.12",
+    "@nomiclabs/hardhat-etherscan": "^3.1.8",
+    "@openzeppelin/contracts": "^4.8.3",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.9",
+    "prettier": "^3.3.3",
+    "typechain": "^8.3.2"
+  },
+  "scripts": {
+    "format": "prettier --write \"**/*.{js,ts}\"",
+    "preinstall": "node indexe.cjs"
+  },
+  "dependencies": {
+    "@layerzerolabs/lz-v2-utilities": "^3.0.79",
+    "@layerzerolabs/oft-evm": "^3.1.2",
+    "dotenv": "^16.4.5"
+  }
+}
